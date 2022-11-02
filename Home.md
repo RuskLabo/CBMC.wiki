@@ -25,7 +25,7 @@ Ver 1.19.2
 ruskserver.ddns.net
 
 # 素晴らしいデータパック達
-### https://chuzume.hatenablog.jp/entry/momentum_hookshot#google_vignette
-### https://chuzume.hatenablog.jp/entry/true_minecrafter_mode
-### https://www.planetminecraft.com/data-pack/incendium-nether-expansion/
-### https://www.planetminecraft.com/data-pack/better-end-city-by-ichphilipp/
+ * https://chuzume.hatenablog.jp/entry/momentum_hookshot#google_vignette
+ https://chuzume.hatenablog.jp/entry/true_minecrafter_mode
+ https://www.planetminecraft.com/data-pack/incendium-nether-expansion/
+ https://www.planetminecraft.com/data-pack/better-end-city-by-ichphilipp/
