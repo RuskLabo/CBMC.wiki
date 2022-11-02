@@ -1,4 +1,4 @@
-# ClassicBattleMC Wiki
+1. # ClassicBattleMC Wiki
 
 ![](https://cdn.discordapp.com/attachments/890449057233903631/1002124568867131402/cbmc.png)
 
@@ -25,7 +25,7 @@ Ver 1.19.2
 ruskserver.ddns.net
 
 # 素晴らしいデータパック達
- * https://chuzume.hatenablog.jp/entry/momentum_hookshot#google_vignette
- https://chuzume.hatenablog.jp/entry/true_minecrafter_mode
- https://www.planetminecraft.com/data-pack/incendium-nether-expansion/
- https://www.planetminecraft.com/data-pack/better-end-city-by-ichphilipp/
+ 1. https://chuzume.hatenablog.jp/entry/momentum_hookshot#google_vignette
+1.  https://chuzume.hatenablog.jp/entry/true_minecrafter_mode
+1.  https://www.planetminecraft.com/data-pack/incendium-nether-expansion/
+1.  https://www.planetminecraft.com/data-pack/better-end-city-by-ichphilipp/
